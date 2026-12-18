@@ -1,0 +1,62 @@
+{
+  "LogReg": {
+    "val_micro_f1": 0.7472243540547454,
+    "val_macro_f1": 0.6953185224682317,
+    "test_micro_f1": 0.7450564068455655,
+    "test_macro_f1": 0.6924095109556972,
+    "test_accuracy": 0.7450564068455655,
+    "train_time_s": 18.9,
+    "test_f1_grade1": 0.5886556498436802,
+    "test_f1_grade2": 0.7923609493764688,
+    "test_f1_grade3": 0.6962119336469423
+  },
+  "RandomForest": {
+    "val_micro_f1": 0.7219237656689691,
+    "val_macro_f1": 0.6518488640576717,
+    "test_micro_f1": 0.7170192627459006,
+    "test_macro_f1": 0.6440247750074115,
+    "test_accuracy": 0.7170192627459006,
+    "train_time_s": 21.0,
+    "test_f1_grade1": 0.5192878338278932,
+    "test_f1_grade2": 0.7787963653214595,
+    "test_f1_grade3": 0.6339901258728817
+  },
+  "ANN-1": {
+    "val_micro_f1": 0.7468917881811205,
+    "val_macro_f1": 0.6886317383430707,
+    "test_micro_f1": 0.7448517561587066,
+    "test_macro_f1": 0.6850827434882909,
+    "test_accuracy": 0.7448517561587066,
+    "train_time_s": 26.3,
+    "test_f1_grade1": 0.5845254576219043,
+    "test_f1_grade2": 0.7996912389038981,
+    "test_f1_grade3": 0.67103153393907,
+    "epochs": 7.0,
+    "params": 1637763.0
+  },
+  "ANN-2": {
+    "val_micro_f1": 0.7434126375031977,
+    "val_macro_f1": 0.6934147122068187,
+    "test_micro_f1": 0.738098283492364,
+    "test_macro_f1": 0.6865840212030916,
+    "test_accuracy": 0.738098283492364,
+    "train_time_s": 27.0,
+    "test_f1_grade1": 0.5752145761180545,
+    "test_f1_grade2": 0.7805800756620429,
+    "test_f1_grade3": 0.7039574118291776,
+    "epochs": 7.0,
+    "params": 455507.0
+  },
+  "ANN-2 (class-weighted)": {
+    "val_micro_f1": 0.685264773599386,
+    "val_macro_f1": 0.6662671377013953,
+    "test_micro_f1": 0.6839937581540508,
+    "test_macro_f1": 0.6644993434863489,
+    "test_accuracy": 0.6839937581540508,
+    "train_time_s": 29.2,
+    "test_f1_grade1": 0.5945391855372286,
+    "test_f1_grade2": 0.6907582631237849,
+    "test_f1_grade3": 0.7082005817980329,
+    "epochs": 7.0
+  }
+}
